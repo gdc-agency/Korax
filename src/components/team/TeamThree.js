@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 export default class TeamThree extends React.Component {
     render(){
@@ -20,10 +19,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img1.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -43,10 +42,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img2.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -66,10 +65,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img3.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -89,10 +88,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img4.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -112,10 +111,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img5.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -135,10 +134,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img6.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -159,16 +158,16 @@ export default class TeamThree extends React.Component {
                                         <div className="social-link">
                                             <ul>
                                                 <li>
-                                                    <a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a>
+                                                    <a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a>
                                                 </li>
                                                 <li>
-                                                    <a className="ims" href="#"><span className="icon-instagram"></span></a>
+                                                    <a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a>
                                                 </li>
                                                 <li>
-                                                    <a className="tw" href="#"><span className="icon-twitter"></span></a>
+                                                    <a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a>
                                                 </li>
                                                 <li>
-                                                    <a className="gp" href="#"><span className="icon-google-plus"></span></a>
+                                                    <a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a>
                                                 </li>
                                             </ul>
                                         </div>
@@ -189,10 +188,10 @@ export default class TeamThree extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img8.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>

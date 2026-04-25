@@ -21,10 +21,10 @@ export default class TeamTwo extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img1.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -44,10 +44,10 @@ export default class TeamTwo extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img2.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -67,10 +67,10 @@ export default class TeamTwo extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img3.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -90,10 +90,10 @@ export default class TeamTwo extends React.Component {
                                         <img src={publicUrl+"assets/images/team/team-v1-img4.jpg"} alt="#" />
                                         <div className="social-link">
                                             <ul>
-                                                <li><a className="fb" href="#"><span className="icon-facebook-app-symbol"></span></a></li>
-                                                <li><a className="ims" href="#"><span className="icon-instagram"></span></a></li>
-                                                <li><a className="tw" href="#"><span className="icon-twitter"></span></a></li>
-                                                <li><a className="gp" href="#"><span className="icon-google-plus"></span></a></li>
+                                                <li><a className="fb" href="/#" aria-label="Facebook"><span className="icon-facebook-app-symbol"></span></a></li>
+                                                <li><a className="ims" href="/#" aria-label="Instagram"><span className="icon-instagram"></span></a></li>
+                                                <li><a className="tw" href="/#" aria-label="Twitter"><span className="icon-twitter"></span></a></li>
+                                                <li><a className="gp" href="/#" aria-label="Google Plus"><span className="icon-google-plus"></span></a></li>
                                             </ul>
                                         </div>
                                     </div>

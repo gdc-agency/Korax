@@ -173,8 +173,12 @@ export default class ListingTwo extends React.Component {
                                             <div className="filter_inner_content">
                                                 <div className="left">
                                                     <div className="left_icon">
-                                                        <a href="listings1.html" className="icon-pixels active"></a>
-                                                        <a href="listings2.html" className="list-icon icon-list"></a>
+                                                        <a href="listings1.html" className="icon-pixels active" aria-label="Grid view">
+                                                            <span className="sr-only">Grid view</span>
+                                                        </a>
+                                                        <a href="listings2.html" className="list-icon icon-list" aria-label="List view">
+                                                            <span className="sr-only">List view</span>
+                                                        </a>
                                                     </div>
                                                     <div className="left_text">
                                                         <h4>Over 85 Restaurants Found</h4>

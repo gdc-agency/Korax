@@ -10,7 +10,7 @@ export default class HeroOne extends React.Component {
             $(".slider-bg-slide").each(function () {
               var Self = $(this);
               var bgSlideOptions = Self.data("options");
-              var bannerTwoSlides = Self.vegas(bgSlideOptions);
+              Self.vegas(bgSlideOptions);
             });
         }
 

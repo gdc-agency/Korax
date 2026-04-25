@@ -64,11 +64,11 @@ export default class TeamContentDetails extends React.Component {
                                             <h6>Follow us:</h6>
                                         </div>
                                         <ul>
-                                            <li><a href="#"><i className="fab fa-facebook"></i></a></li>
-                                            <li><a href="#"><i className="fab fa-twitter"></i></a></li>
-                                            <li><a href="#"><i className="fab fa-instagram"></i></a></li>
-                                            <li><a href="#"><i className="fab fa-pinterest-p"></i></a></li>
-                                            <li><a href="#"><i className="fab fa-linkedin"></i></a></li>
+                                            <li><a href="/#" aria-label="Facebook"><i className="fab fa-facebook"></i></a></li>
+                                            <li><a href="/#" aria-label="Twitter"><i className="fab fa-twitter"></i></a></li>
+                                            <li><a href="/#" aria-label="Instagram"><i className="fab fa-instagram"></i></a></li>
+                                            <li><a href="/#" aria-label="Pinterest"><i className="fab fa-pinterest-p"></i></a></li>
+                                            <li><a href="/#" aria-label="LinkedIn"><i className="fab fa-linkedin"></i></a></li>
                                         </ul>
                                     </div>
                                 </div>
