@@ -36,25 +36,25 @@ function App() {
     }, []
   );
   return (
-    <Router>
+    <Router basename={process.env.PUBLIC_URL}>
       <ScrollToTopRoute />
         <Routes>
-            <Route path={`${process.env.PUBLIC_URL}/`} exact element={<HomeDefault />} />
-            <Route path={`${process.env.PUBLIC_URL}/home-two`} exact element={<HomeTwo />} />
-            <Route path={`${process.env.PUBLIC_URL}/home-three`} exact element={<HomeThree />} />
-            <Route path={`${process.env.PUBLIC_URL}/about`} exact element={<About />} />
-            <Route path={`${process.env.PUBLIC_URL}/listings1`} exact element={<ListingsOne />} />
-            <Route path={`${process.env.PUBLIC_URL}/listings2`} exact element={<ListingsTwo />} />
-            <Route path={`${process.env.PUBLIC_URL}/listings3`} exact element={<ListingsThree />} />
-            <Route path={`${process.env.PUBLIC_URL}/listings-details`} exact element={<ListingsDetails />} />
-            <Route path={`${process.env.PUBLIC_URL}/categories`} exact element={<Categories />} />
-            <Route path={`${process.env.PUBLIC_URL}/visited`} exact element={<Visited />} />
-            <Route path={`${process.env.PUBLIC_URL}/team`} exact element={<Team />} />
-            <Route path={`${process.env.PUBLIC_URL}/team-details`} exact element={<TeamDetails />} />
-            <Route path={`${process.env.PUBLIC_URL}/blog`} exact element={<Blog />} />
-            <Route path={`${process.env.PUBLIC_URL}/blog-details`} exact element={<BlogDetails />} />
-            <Route path={`${process.env.PUBLIC_URL}/contact`} exact element={<Contact />} />
-            <Route path={`${process.env.PUBLIC_URL}/*`} exact element={<Error />} />
+            <Route path="/" element={<HomeDefault />} />
+            <Route path="/home-two" element={<HomeTwo />} />
+            <Route path="/home-three" element={<HomeThree />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/listings1" element={<ListingsOne />} />
+            <Route path="/listings2" element={<ListingsTwo />} />
+            <Route path="/listings3" element={<ListingsThree />} />
+            <Route path="/listings-details" element={<ListingsDetails />} />
+            <Route path="/categories" element={<Categories />} />
+            <Route path="/visited" element={<Visited />} />
+            <Route path="/team" element={<Team />} />
+            <Route path="/team-details" element={<TeamDetails />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog-details" element={<BlogDetails />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="*" element={<Error />} />
         </Routes>
         <ScrollToTop className="scrollUp" smooth top="1500" component={<FaAngleUp />} />
     </Router>
