@@ -35,8 +35,11 @@ function App() {
       }).init();
     }, []
   );
+
+  const basename =
+    process.env.PUBLIC_URL && process.env.PUBLIC_URL !== '.' ? process.env.PUBLIC_URL : undefined;
   return (
-    <Router basename={process.env.PUBLIC_URL}>
+    <Router basename={basename}>
       <ScrollToTopRoute />
         <Routes>
             <Route path="/" element={<HomeDefault />} />
