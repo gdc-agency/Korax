@@ -140,7 +140,7 @@ export default class FooterOne extends React.Component {
                                 <div className="col-xl-12">
                                     <div className="footer-one__bottom-inner text-center">
                                         <div className="footer-one__bottom-text">
-                                            <p>Copyright © 2022 <Link to={process.env.PUBLIC_URL + `/`}>Korax.</Link> All Rights Reserved.</p>
+                                            <p>Copyright © 2025 <a href="https://gloabldigitalcare.pk">Gloabl Digital care</a> All Rights Reserved.</p>
                                         </div>
                                     </div>
                                 </div>

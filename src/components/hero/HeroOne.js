@@ -48,6 +48,7 @@ export default class HeroOne extends React.Component {
 
     }
     render(){
+        const publicUrl = `${process.env.PUBLIC_URL || ''}/`;
         return (
             <>
 
@@ -55,7 +56,7 @@ export default class HeroOne extends React.Component {
                 <section className="banner-one">
                     <div className="banner-one__inner">
                         <div className="slider-bg-slide"
-                            data-options='{ "delay": 5000, "slides": [ { "src": "assets/images/backgrounds/banner-v1-bg1.jpg" }, { "src": "assets/images/backgrounds/banner-v1-bg2.jpg" }, { "src": "assets/images/backgrounds/banner-v1-bg3.jpg" } ], "transition": "fade", "animation": "kenburns", "timer": false, "align": "top" }'>
+                            data-options={`{ "delay": 5000, "slides": [ { "src": "${publicUrl}assets/images/backgrounds/banner-v1-bg1.jpg" }, { "src": "${publicUrl}assets/images/backgrounds/banner-v1-bg2.jpg" }, { "src": "${publicUrl}assets/images/backgrounds/banner-v1-bg3.jpg" } ], "transition": "fade", "animation": "kenburns", "timer": false, "align": "top" }`}>
                         </div>
                         <div className="slider-bg-slide-overly"></div>
                         <div className="container">
